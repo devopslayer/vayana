@@ -1,0 +1,30 @@
+.sidebar-overlay {
+  position: fixed;
+  inset: 56px 0 0 0;
+  background: rgba(10, 12, 14, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 200ms ease;
+  z-index: 1035;
+}
+
+.sidebar-overlay.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sidebar-drawer {
+  font-size: 0.95rem;
+}
+
+.sidebar-nav .nav-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.sidebar-drawer hr {
+  border-top: 1px solid #edf2f4;
+  margin: 12px 0;
+}

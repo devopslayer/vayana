@@ -1,0 +1,28 @@
+.itinerary-form .form-control {
+  border-radius: 6px;
+  padding: 0.5rem 0.65rem;
+  box-shadow: none;
+  border: 1px solid #e6eef0;
+}
+
+.itinerary-form .form-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+  color: #24303a;
+}
+
+.day-box {
+  padding: 0.75rem;
+}
+
+.itinerary-form .btn-primary {
+  background: var(--accent);
+  border: 0;
+  padding: 0.5rem 0.9rem;
+}
+
+.itinerary-form .btn-primary:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
